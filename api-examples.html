@@ -1,0 +1,63 @@
+<!DOCTYPE>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Examples - Yeshwanth Gurram</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">YG</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" style="padding: 80px 20px;">
+        <h1>API Documentation Examples</h1>
+        <p style="margin: 1rem 0 2.5rem; color: var(--text-light);">
+            Transaction sequence flows demonstrating retail API requests and responses.
+        </p>
+
+        <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+            <article style="background: var(--light-bg); border-radius: 8px; padding: 1.5rem;">
+                <h2>Simple Item Transaction</h2>
+                <p>Start a transaction, add a regular item, calculate the total, and pay by EFT.</p>
+                <a class="portfolio-link" href="docs/1-sequence-flows-transaction-with-simple-item.md">View API example →</a>
+            </article>
+
+            <article style="background: var(--light-bg); border-radius: 8px; padding: 1.5rem;">
+                <h2>Item Sold by Weight</h2>
+                <p>Process a kilogram-based item, apply a ticket discount, and complete EFT payment.</p>
+                <a class="portfolio-link" href="docs/2-sequence-flows-transaction-with-item-by-weight.md">View API example →</a>
+            </article>
+
+            <article style="background: var(--light-bg); border-radius: 8px; padding: 1.5rem;">
+                <h2>Loyalty Card and Promotion</h2>
+                <p>Add a loyalty card, sell an item with a 10% promotion, and complete payment.</p>
+                <a class="portfolio-link" href="docs/3-sequence-flows-transaction-with-loyalty-card.md">View API example →</a>
+            </article>
+
+            <article style="background: var(--light-bg); border-radius: 8px; padding: 1.5rem;">
+                <h2>Voided Item Transaction</h2>
+                <p>Add two items, void one item, recalculate the balance, and complete EFT payment.</p>
+                <a class="portfolio-link" href="docs/4-sequence-flows-transaction-with-void-item.md">View API example →</a>
+            </article>
+        </section>
+
+        <p style="margin-top: 2.5rem;"><a class="portfolio-link" href="portfolio.html">← Back to Portfolio</a></p>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Yeshwanth Gurram. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

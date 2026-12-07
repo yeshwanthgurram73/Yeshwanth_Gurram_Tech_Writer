@@ -1,74 +1,112 @@
-I am a Senior Technical Writer with over 6 years of experience in product documentation, with a proven track record of delivering high-quality documentation on time. Throughout my career, I have worked across diverse industries, including Energy Management, Manufacturing, Infrastructure, Automobile, and Information Technology, allowing me to develop a broad understanding of complex products and technologies.
+# Yeshwanth Gurram
 
-I specialize in creating, maintaining, and publishing user-centric documentation that enables customers and stakeholders to effectively understand and use products and solutions. My expertise includes developing User Guides, Release Notes, API Documentation, Functional Highlights, Operational Guides, Configuration Guides, Installation Manuals, Service Manuals, Specification Manuals, Cybersecurity Guides, Online Help, Mobile Help, Troubleshooting Guides, and Special Instruction Manuals.
+## Professional Summary
 
-In my current and previous roles, I have been responsible for drafting Release Notes for new software versions, ensuring that feature enhancements, bug fixes, and product updates are communicated clearly and accurately. I regularly update User Guides, validate API collections, and maintain API documentation, Functional Highlights, TLog, PosLog, and Operational Guides to reflect the latest product capabilities.
+Technical Writer with 6.6 years of experience creating and maintaining user-facing product documentation across software, infrastructure, manufacturing, energy management, and automobile domains.
 
-I actively participate in Agile development processes, including Sprint Planning, Elaboration Meetings, Acceptance Testing (AT) Meetings, Demo Sessions, and Release Planning activities. By collaborating closely with Product Managers, Software Developers, QA Engineers, Designers, and Subject Matter Experts (SMEs), I gather accurate technical information and transform complex concepts into clear, concise, and user-friendly documentation.
+Experienced with user guides, release notes, configuration guides, online help, API documentation, troubleshooting content, UI-facing content, functional highlights, and TLog/PosLog content.
 
-My experience includes working with both the Document Development Life Cycle (DDLC) and the Software Development Life Cycle (SDLC). I have successfully managed documentation deliverables alongside development sprints, ensuring alignment with project goals, release schedules, and organizational standards. I continuously contribute to improving documentation processes, establishing best practices, and maintaining compliance with company style guides.
+Uses AI-assisted documentation workflows with GitHub Copilot in Visual Studio Code, structured `skills.md` instruction files, and Jira epic data to accelerate release-note drafting while retaining technical validation, editorial review, and alignment with product behavior.
 
-I am skilled in single sourcing, structured authoring, topic-based writing, and DITA methodologies. I have extensive experience managing multilingual documentation by exporting translation XML packages and coordinating with translation vendors to localize content into multiple languages, including Chinese, French, and English.
+## Core Skills
 
-Throughout my career, I have collaborated with engineers, product managers, designers, support teams, and upper management to create high-quality documentation and user assistance materials that help customers succeed. I am a self-driven professional, an effective communicator, and a passionate advocate of technology who enjoys solving complex documentation challenges.
+### Content Development
+- User Guides and How-to Content
+- Online Help and UI/UX Documentation
+- Troubleshooting and Configuration Guides
+- Release Notes and Functional Highlights
+- API Documentation
 
-I have also been involved in strategic initiatives to modernize and re-platform large-scale documentation systems. My responsibilities have included managing both pre-sales and post-sales content such as:
+### AI-Assisted Authoring
+- GitHub Copilot
+- AI Agents for Writing
+- Prompt and Instruction Engineering
+- `skills.md` Instruction Files
+- Jira-to-Release-Notes Automation
+- AI-Assisted Drafting and Review
 
-* User Guides
-* How-to Videos
-* Product Images
-* CAD Models
-* Catalogs
-* Release Notes
-* Online Help Systems
-* Installation and Service Manuals
-* Technical Specifications
+### Cloud and Operations
+- AWS Cloud Environments
+- Site Reliability Engineering Collaboration
+- Cloud and Operational Documentation
 
-My expertise extends to identifying documentation requirements, planning content strategies, designing documentation architectures, developing content, and publishing deliverables across multiple platforms.
+### Content Lifecycle
+- Requirements intake
+- Storyboarding and outlining
+- Drafting and peer review
+- SME and product review
+- Revision and publishing
+- Support and post-release updates
 
-During my experience supporting Caterpillar products and applications, I collaborated with business development managers, software engineers, support teams, and subject matter experts to design, develop, and manage technical documentation. I contributed to projects involving Caterpillar engines, MineStar™, and Product Link™ software solutions.
+### Information Gathering
+- Demo meetings and SME walkthroughs
+- Product discussions and sprint planning
+- Release previews and requirements analysis
+- Clarifying questions and defect reproduction
 
-In these roles, I created and maintained:
+### Visual Documentation
+- Snagit screen captures
+- Product images and annotated visuals
+- UI documentation
+- How-to video and video content support
 
-* User Guides
-* Specification Manuals
-* Assembly and Disassembly Guides
-* System Operation Manuals
-* Installation Guides
-* Troubleshooting Manuals
-* Testing and Adjusting Guides
-* Release Notes
-* Special Instruction Manuals
+### Tools
+Microsoft Word, Snagit, JIRA, Confluence, GitHub, GitHub Copilot, Visual Studio Code, Markdown, AWS, MadCap Flare, RoboHelp, Adobe FrameMaker, DITA XML, Swagger, Postman, ServiceNow
 
-I also assisted in resolving customer issues through the ServiceNow CRM platform by collaborating with support teams and updating documentation based on customer feedback and real-world usage scenarios.
+## Professional Experience
 
-My technical toolset includes:
+### Senior Technical Writer | NCR Voyix
+**January 2025 – Present**
 
-* Arbortext Editor
-* Canvas X
-* Creo Illustrate
-* Creo Parametric
-* DITA-based authoring environments
-* API documentation platforms
-* XML-based publishing systems
+- Create and maintain release-driven product documentation, including release notes, user guides, operational guides, functional highlights, TLog/PosLog content, and API documentation for POS and retail software products.
+- Use GitHub Copilot integrated into Visual Studio Code to support AI-assisted technical writing, content refinement, and repeatable documentation workflows.
+- Define and refine writing instructions in `skills.md` files to guide AI agents on structure, tone, terminology, formatting, and release-note conventions.
+- Retrieve and organize Jira epic information as source input for release documentation, then use an AI-assisted workflow to draft and assemble release notes.
+- Review and edit AI-generated drafts for accuracy, completeness, clarity, terminology, and alignment with validated product behavior.
+- Participate in elaboration, acceptance testing, and demo meetings to gather product information and clarify functionality with product managers, developers, and QA teams.
+- Collaborate with Site Reliability Engineering teams and work with AWS cloud environments to understand technical and operational context.
+- Translate complex technical and functional requirements into clear, user-facing instructions.
+- Update documentation for software versions, feature changes, bug fixes, and API updates; test API collections and reflect validated behavior.
+- Produce UI-facing content such as error messages, system messages, and operator notifications for XLR and WPF POS platforms.
+- Use Snagit, Microsoft Word, JIRA, Confluence, GitHub, Markdown, MadCap Flare, Swagger, and Postman.
 
-Additionally, I have extensive experience creating graphics, illustrations, and structured content to support technical documentation initiatives.
+### Senior Technical Writer | Vitech Systems Asia
+**April 2024 – January 2025**
 
-I am highly experienced in API documentation and have developed comprehensive API guides that detail functionality, endpoints, request and response formats, parameters, authentication methods, error codes, and practical usage examples. By working closely with development teams, I ensure API documentation remains accurate, complete, and aligned with product updates.
+- Developed new-feature documentation including release notes, user guides, configuration guides, UI/UX documentation, and API documentation.
+- Participated in sprint planning and coordinated documentation tasks with release schedules.
+- Collaborated with product managers, developers, and QA teams to gather, validate, and translate complex information.
+- Applied Agile development practices, DDLC, and SDLC concepts across content development and delivery.
+- Maintained documentation against style guides while managing multiple projects and timelines.
 
-My strengths include:
+### Technical Writer | Schneider Electric
+**September 2022 – March 2024**
 
-* Technical Documentation
-* API Documentation
-* Agile Documentation Practices
-* Single Sourcing
-* Structured Authoring (DITA)
-* Release Notes Development
-* User Assistance Content
-* Cross-functional Collaboration
-* Content Strategy and Planning
-* Documentation Process Improvement
-* Translation and Localization Management
-* Customer-focused Communication
+- Created and maintained pre-sales and post-sales documentation including user guides, installation guides, cybersecurity guides, catalogs, release notes, online help, and how-to video assets.
+- Worked with engineers, product managers, and designers to identify needs and support publishing.
+- Managed broad documentation assets during re-platforming, including online help, images, CAD models, catalogs, and videos.
+- Used topic-based writing, single sourcing, and DITA practices for reusable documentation.
+- Maintained API documentation covering functionality, endpoints, parameters, request/response formats, error codes, and examples.
 
-I pride myself on understanding complex technologies and simplifying them into clear, concise, and actionable information while always keeping the end user’s needs and experience at the center of my work.
+### Service Information Developer | Caterpillar Inc
+**January 2020 – August 2022**
+
+- Created user guides, specification manuals, assembly/disassembly guides, special-instruction guides, troubleshooting manuals, release notes, installation guides, system-operation manuals, and testing/adjusting guides.
+- Collaborated with business development managers, software engineers, SMEs, and support teams to create internal and customer-facing content.
+- Created software documentation and online help for Caterpillar MineStar and ProductLink applications.
+- Investigated customer issues through ServiceNow and worked with support teams to update documentation based on real usage scenarios.
+- Created structured, topic-based, single-source content and supporting graphics using Arbortext, CanvasX, Creo Illustrate, Creo Parametric, and related tools.
+
+## Education
+
+- M.Tech – Sreenidhi Institute of Science and Technology, Ghatkesar | 2019
+- B.Tech / B.E. – Aurora's Research and Technological Institute | 2017
+
+## Courses and Certifications
+
+- What is Generative AI
+- Prompt Engineering
+
+## Languages
+
+English | Telugu | Hindi
